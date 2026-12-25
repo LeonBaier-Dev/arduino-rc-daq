@@ -24,4 +24,8 @@ Kleines Messprojekt, um die Ladekurve eines RC-Glieds mit einem ESP32 aufzunehme
 2. Python-Pakete installieren:
    ```bash
    pip install pyserial matplotlib numpy
+3. Skript starten (falls nötig, `PORT` im Code anpassen):
+   ```bash
+   python scripts/plot_rc_curve.py
+   ```
 
