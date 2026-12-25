@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # arduino-rc-daq
 
 Kleines Messprojekt, um die Ladekurve eines RC-Glieds mit einem ESP32 aufzunehmen und in Python auszuwerten.
@@ -25,6 +25,3 @@ Kleines Messprojekt, um die Ladekurve eines RC-Glieds mit einem ESP32 aufzunehme
    ```bash
    pip install pyserial matplotlib numpy
 =======
-# Arduino RC-DAQ
-Messdatenerfassung und Auswertung der Lade-/Entladekurve eines RC-Glieds mit Arduino und Python.
->>>>>>> 9db375e7e916fb5675c2c1bba1d36cc21841c7cb
