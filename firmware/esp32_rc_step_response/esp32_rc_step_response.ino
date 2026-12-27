@@ -1,5 +1,5 @@
-const int CHARGE_PIN = 13; // Pin A12 auf dem Board
-const int SENSE_PIN  = 32; // Pin A7 auf dem Board
+const int CHARGE_PIN = 13; // Pin A12 Board
+const int SENSE_PIN  = 32; // Pin A7 Board
 
 void setup() {
   Serial.begin(115200);
@@ -10,11 +10,9 @@ void setup() {
 }
 
 void loop() {
-  // 1. Kondensator komplett entladen (500 ms reichen locker bei 1 kOhm * 10 uF = 10 ms)
   digitalWrite(CHARGE_PIN, LOW);
   delay(500);
 
-  // 2. Laden starten und Kurve 80 ms lang messen
   unsigned long startMicros = micros();
   digitalWrite(CHARGE_PIN, HIGH);
 
@@ -30,5 +28,5 @@ void loop() {
     delay(2);
   }
 
-  delay(2000); // 2 Sekunden Pause bis zur nächsten Messung
+  delay(2000); 
 }
