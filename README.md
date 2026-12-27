@@ -19,7 +19,7 @@ Kleines Messprojekt, um die Ladekurve eines RC-Glieds mit einem ESP32 aufzunehme
 - `data/rc_measurement.csv` – Rohdaten einer Messung
 - `docs/` – Plot und Foto vom Aufbau
 
-## Benutzen
+## Verwendung
 1. Sketch aus `firmware/` in der Arduino IDE auf den ESP32 flashen (danach den Seriellen Monitor schließen).
 2. Python-Pakete installieren:
    ```bash
